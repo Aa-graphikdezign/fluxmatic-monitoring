@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Admin Dashboard Templates - Color Admin Template</title>
+
+    <!-- Meta -->
+    <meta name="description" content="Marketplace for Bootstrap Admin Dashboards" />
+    <meta name="author" content="Bootstrap Gallery" />
+    <link rel="canonical" href="https://bootstrapget.com/">
+    <meta property="og:url" content="https://bootstrapget.com">
+    <meta property="og:title" content="Admin Templates - Dashboard Templates | Bootstrap Admin">
+    <meta property="og:description" content="Marketplace for Bootstrap Admin Dashboards">
+    <meta property="og:type" content="Website">
+    <meta property="og:site_name" content="Bootstrap Gallery">
+    <link rel="shortcut icon" href="assets/images/favicon.svg" />
+
+    <!-- *************
+			************ CSS Files *************
+		************* -->
+    <link rel="stylesheet" href="assets/fonts/bootstrap/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="assets/css/main.min.css" />
+
+    <!-- *************
+			************ Vendor Css Files *************
+		************ -->
+
+    <!-- Scrollbar CSS -->
+    <link rel="stylesheet" href="assets/vendor/overlay-scroll/OverlayScrollbars.min.css" />
+
+  </head>
+
+  <body>
+    <!-- Page wrapper start -->
+    <div class="page-wrapper">
+
+      <!-- App header starts -->
+      <div class="app-header">
+
+        <!-- App brand start -->
+        <div class="app-brand py-2 d-flex align-items-center">
+          <a href="index.html">
+            <img src="assets/images/logo.svg" class="logo" alt="Admin Templates">
+          </a>
+        </div>
+        <!-- App brand end -->
+
+        <!-- Toggle buttons start -->
+        <div class="d-flex ms-4">
+          <button type="button" class="btn btn-outline-info btn-sm toggle-sidebar" id="toggle-sidebar"
+            title="Toggle sidebar">
+            <i class="bi bi-list fs-5"></i>
+          </button>
+          <button type="button" class="btn btn-outline-info btn-sm pin-sidebar" id="pin-sidebar" title="Pin sidebar">
+            <i class="bi bi-list fs-5"></i>
+          </button>
+        </div>
+        <!-- Toggle buttons end -->
+
+
+        <!-- App header actions start -->
+        <div class="header-actions gap-3">
+
+          <!-- Search container starts -->
+          <div class="search-container d-lg-flex d-none">
+            <input type="text" class="form-control" id="searchData" placeholder="Search">
+            <i class="bi bi-search"></i>
+          </div>
+          <!-- Search container ends -->
+
+          <!-- Header action starts -->
+          <div class="header-actions-block rounded-5 p-2 gap-2 d-sm-flex d-none">
+            <div class="dropdown">
+              <a class="dropdown-toggle action-icon" href="#!" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                <i class="bi bi-clipboard-check"></i>
+              </a>
+              <div class="dropdown-menu dropdown-menu-end dropdown-menu-md">
+
+                <h5 class="p-3 pb-0">Activity</h5>
+                <!-- Activity start -->
+                <div class="scroll300">
+                  <div class="header-activity d-grid gap-3 p-3">
+
+                    <!-- Activity item -->
+                    <div class="d-flex align-items-start">
+                      <div class="badge bg-info rounded-pill me-3 mt-1">
+                        <i class="bi bi-info-circle"></i>
+                      </div>
+                      <div>
+                        <p class="mb-1 text-muted small">2 hours ago</p>
+                        <p class="mb-0">New message received with file attachments from marketing team.</p>
+                      </div>
+                    </div>
+
+                    <!-- Activity item -->
+                    <div class="d-flex align-items-start">
+                      <div class="badge bg-danger rounded-pill me-3 mt-1">
+                        <i class="bi bi-exclamation-circle"></i>
+                      </div>
+                      <div>
+                        <p class="mb-1 text-muted small">3 hours ago</p>
+                        <p class="mb-0">Failed to deliver system notification to list owner due to missing address.</p>
+                      </div>
+                    </div>
+
+                    <!-- Activity item -->
+                    <div class="d-flex align-items-start">
+                      <div class="badge bg-success rounded-pill me-3 mt-1">
+                        <i class="bi bi-check-circle"></i>
+                      </div>
+                      <div>
+                        <p class="mb-1 text-muted small">6 hours ago</p>
+                        <p class="mb-0">Change log successfully submitted and archived in compliance history.</p>
+                      </div>
+                    </div>
+
+                    <!-- Activity item -->
+                    <div class="d-flex align-items-start">
+                      <div class="badge bg-warning rounded-pill me-3 mt-1">
+                        <i class="bi bi-exclamation-triangle"></i>
+                      </div>
+                      <div>
+                        <p class="mb-1 text-muted small">9 hours ago</p>
+                        <p class="mb-0">Partner agreement flagged for review — pending executive approval.</p>
+                      </div>
+                    </div>
+
+                    <!-- Activity item -->
+                    <div class="d-flex align-items-start">
+                      <div class="badge bg-info rounded-pill me-3 mt-1">
+                        <i class="bi bi-info-circle"></i>
+                      </div>
+                      <div>
+                        <p class="mb-1 text-muted small">3 days ago</p>
+                        <p class="mb-0">Notification preferences updated by product manager for subscription events.</p>
+                      </div>
+                    </div>
+
+                    <!-- Activity item -->
+                    <div class="d-flex align-items-start">
+                      <div class="badge bg-danger rounded-pill me-3 mt-1">
+                        <i class="bi bi-x-circle"></i>
+                      </div>
+                      <div>
+                        <p class="mb-1 text-muted small">5 days ago</p>
+                        <p class="mb-0">Customer requested activity reports shared via secure download link.</p>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+                <!-- Activity end -->
+              </div>
+            </div>
+            <div class="dropdown">
+              <a class="dropdown-toggle action-icon" href="#!" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                <i class="bi bi-handbag"></i>
+                <span class="count-label info">6</span>
+              </a>
+              <div class="dropdown-menu dropdown-menu-end dropdown-menu-md">
+                <div class="d-grid gap-2 p-3">
+                  <div class="p-3 border rounded-2">
+                    <h3 class="mb-1">$35,000</h3>
+                    <div class="mb-1 d-flex justify-content-between">
+                      <span>Revenue</span>
+                      <span class="text-primary">+2%</span>
+                    </div>
+                    <div class="progress small">
+                      <div class="progress-bar bg-primary w-20" role="progressbar" title="20% complete"
+                        aria-valuenow="20" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                  </div>
+                  <div class="p-3 border rounded-2">
+                    <h3 class="mb-1">$48,000</h3>
+                    <div class="mb-1 d-flex justify-content-between">
+                      <span>Income</span>
+                      <span class="text-primary">+7%</span>
+                    </div>
+                    <div class="progress small">
+                      <div class="progress-bar bg-primary w-50" role="progressbar" title="50% complete"
+                        aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                  </div>
+                  <div class="p-3 border rounded-2">
+                    <h3 class="mb-1">2800</h3>
+                    <div class="mb-1 d-flex justify-content-between">
+                      <span>Sales</span>
+                      <span class="text-danger">+3%</span>
+                    </div>
+                    <div class="progress small">
+                      <div class="progress-bar bg-primary w-80" role="progressbar" title="80% complete"
+                        aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                  </div>
+                  <a href="javascript:void(0)" class="btn btn-primary">View all</a>
+                </div>
+              </div>
+            </div>
+            <div class="dropdown">
+              <a class="dropdown-toggle action-icon" href="#!" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                <i class="bi bi-exclamation-triangle"></i>
+                <span class="count-label danger">9</span>
+              </a>
+              <div class="dropdown-menu dropdown-menu-end dropdown-menu-md">
+                <div class="d-grid gap-4 p-3">
+                  <div class="d-flex">
+                    <img src="assets/images/user.png" class="img-3x me-3 rounded-2" alt="Dark Admin Template" />
+                    <div class="m-0">
+                      <h6>Alexandra Santos</h6>
+                      <p class="mb-2">Membership has been ended.</p>
+                      <span class="badge bg-danger">Important</span>
+                    </div>
+                  </div>
+                  <div class="d-flex">
+                    <img src="assets/images/user2.png" class="img-3x me-3 rounded-2" alt="Dark Admin Template" />
+                    <div class="m-0">
+                      <h6>Oliver Hardin</h6>
+                      <p class="mb-1">Congratulate, James for new job.</p>
+                      <span class="badge bg-info">Remainder</span>
+                    </div>
+                  </div>
+                  <div class="d-flex">
+                    <img src="assets/images/user1.png" class="img-3x me-3 rounded-2" alt="Dark Admin Template" />
+                    <div class="m-0">
+                      <h6>Murray Patrick</h6>
+                      <p class="mb-1">Lewis added new schedule release.</p>
+                      <span class="badge bg-success">Network</span>
+                    </div>
+                  </div>
+                  <a href="javascript:void(0)" class="btn btn-primary">View all</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Header action ends -->
+
+          <!-- Header settings starts -->
+          <div class="dropdown">
+            <a id="userSettings" class="dropdown-toggle d-flex py-2 align-items-center text-decoration-none" href="#!"
+              role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <div class="icon-box md bg-primary text-white rounded-5">MS</div>
+            </a>
+            <div class="dropdown-menu dropdown-menu-end p-3">
+              <div class="text-center mb-3">
+                <div class="radial-graph-mini auto-align-graph">
+                  <div id="credits"></div>
+                </div>
+                <h6 class="mb-1 text-decoration-underline">360/2000</h6>
+                <p class="mb-1 small">Credits</p>
+                <span class="badge bg-success">Online</span>
+              </div>
+              <div class="d-grid gap-1">
+                <a href="profile.html" class="btn btn-primary btn-sm">User Profile</a>
+                <a href="settings.html" class="btn btn-outline-secondary btn-sm">Settings</a>
+                <a href="login.html" class="btn btn-outline-danger btn-sm">Logout</a>
+              </div>
+            </div>
+          </div>
+          <!-- Header settings starts -->
+
+        </div>
+        <!-- App header actions end -->
+
+      </div>
+      <!-- App header ends -->
+
+      <!-- Main container start -->
+      <div class="main-container">
+
+        <!-- Sidebar wrapper start -->
+        <nav id="sidebar" class="sidebar-wrapper">
+
+          <!-- Sidebar profile starts -->
+          <div class="sidebar-profile">
+            <img src="assets/images/user.png" class="img-3x me-3 rounded-5" alt="Dark Admin Dashboard" />
+            <div class="m-0 text-nowrap">
+              <p class="m-0">Hello &#128075;</p>
+              <h6 class="m-0 text-truncate">Ms. Grace Dalton</h6>
+            </div>
+          </div>
+          <!-- Sidebar profile ends -->
+
+          <!-- Sidebar menu starts -->
+          <div class="sidebarMenuScroll">
+            <ul class="sidebar-menu">
+              <li>
+                <a href="index.html">
+                  <i class="bi bi-bar-chart"></i>
+                  <span class="menu-text">Dashboard</span>
+                </a>
+              </li>
+              <li>
+                <a href="music.html">
+                  <i class="bi bi-music-note-beamed"></i>
+                  <span class="menu-text">Music</span>
+                </a>
+              </li>
+              <li>
+                <a href="analytics.html">
+                  <i class="bi bi-shadows"></i>
+                  <span class="menu-text">Analytics</span>
+                </a>
+              </li>
+              <li>
+                <a href="widgets.html">
+                  <i class="bi bi-ui-radios-grid"></i>
+                  <span class="menu-text">UI Widgets</span>
+                </a>
+              </li>
+              <li>
+                <a href="calendar.html">
+                  <i class="bi bi-calendar2"></i>
+                  <span class="menu-text">Calendar</span>
+                </a>
+              </li>
+              <li>
+                <a href="default.html">
+                  <i class="bi bi-layout-sidebar"></i>
+                  <span class="menu-text">Default Layout</span>
+                </a>
+              </li>
+              <li class="treeview">
+                <a href="#!">
+                  <i class="bi bi-cpu"></i>
+                  <span class="menu-text">Components</span>
+                </a>
+                <ul class="treeview-menu">
+                  <li>
+                    <a href="accordions.html">Accordions</a>
+                  </li>
+                  <li>
+                    <a href="alerts.html">Alerts</a>
+                  </li>
+                  <li>
+                    <a href="avatars.html">Avatars</a>
+                  </li>
+                  <li>
+                    <a href="buttons.html">Buttons</a>
+                  </li>
+                  <li>
+                    <a href="badges.html">Badges</a>
+                  </li>
+                  <li>
+                    <a href="carousel.html">Carousel</a>
+                  </li>
+                  <li>
+                    <a href="list-items.html">List Items</a>
+                  </li>
+                  <li>
+                    <a href="offcanvas.html">Offcanvas</a>
+                  </li>
+                  <li>
+                    <a href="placeholders.html">Placeholders</a>
+                  </li>
+                  <li>
+                    <a href="progress.html">Progress Bars</a>
+                  </li>
+                  <li>
+                    <a href="popovers.html">Popovers</a>
+                  </li>
+                  <li>
+                    <a href="ribbons.html">Ribbons</a>
+                  </li>
+                  <li>
+                    <a href="tooltips.html">Tooltips</a>
+                  </li>
+                  <li>
+                    <a href="spinners.html">Spinners</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="treeview">
+                <a href="#!">
+                  <i class="bi bi-ui-checks-grid"></i>
+                  <span class="menu-text">Forms</span>
+                </a>
+                <ul class="treeview-menu">
+                  <li>
+                    <a href="form-inputs.html">Form Inputs</a>
+                  </li>
+                  <li>
+                    <a href="form-input-groups.html">Form Input Groups</a>
+                  </li>
+                  <li>
+                    <a href="form-checkbox-radio.html">Checkbox &amp; Radio</a>
+                  </li>
+                  <li>
+                    <a href="form-file-input.html">File Input</a>
+                  </li>
+                  <li>
+                    <a href="form-validations.html">Validations</a>
+                  </li>
+                  <li>
+                    <a href="date-time-pickers.html">Date Time Pickers</a>
+                  </li>
+                  <li>
+                    <a href="input-masks.html">Input Masks</a>
+                  </li>
+                  <li>
+                    <a href="input-tags.html">Input Tags</a>
+                  </li>
+                  <li>
+                    <a href="quill-editor.html">Quill Editor</a>
+                  </li>
+                  <li>
+                    <a href="select-dropdowns.html">Select Dropdowns</a>
+                  </li>
+                  <li>
+                    <a href="form-layouts.html">Form Layouts</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="treeview">
+                <a href="#!">
+                  <i class="bi bi-window-sidebar"></i>
+                  <span class="menu-text">Invoices</span>
+                </a>
+                <ul class="treeview-menu">
+                  <li>
+                    <a href="create-invoice.html">Create Invoice</a>
+                  </li>
+                  <li>
+                    <a href="view-invoice.html">View Invoice</a>
+                  </li>
+                  <li>
+                    <a href="invoice-list.html">Invoice List</a>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <a href="tables.html">
+                  <i class="bi bi-border-all"></i>
+                  <span class="menu-text">Tables</span>
+                </a>
+              </li>
+              <li>
+                <a href="events.html">
+                  <i class="bi bi-calendar4"></i>
+                  <span class="menu-text">Events</span>
+                </a>
+              </li>
+              <li>
+                <a href="subscribers.html">
+                  <i class="bi bi-check-circle"></i>
+                  <span class="menu-text">Subscribers</span>
+                </a>
+              </li>
+              <li class="active current-page">
+                <a href="contacts.html">
+                  <i class="bi bi-wallet2"></i>
+                  <span class="menu-text">Contacts</span>
+                </a>
+              </li>
+              <li>
+                <a href="settings.html">
+                  <i class="bi bi-gear"></i>
+                  <span class="menu-text">Settings</span>
+                </a>
+              </li>
+              <li>
+                <a href="profile.html">
+                  <i class="bi bi-person-square"></i>
+                  <span class="menu-text">Profile</span>
+                </a>
+              </li>
+              <li class="treeview">
+                <a href="#!">
+                  <i class="bi bi-code-square"></i>
+                  <span class="menu-text">Cards</span>
+                </a>
+                <ul class="treeview-menu">
+                  <li>
+                    <a href="cards.html">Cards</a>
+                  </li>
+                  <li>
+                    <a href="advanced-cards.html">Advanced Cards</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="treeview">
+                <a href="#!">
+                  <i class="bi bi-pie-chart"></i>
+                  <span class="menu-text">Graphs</span>
+                </a>
+                <ul class="treeview-menu">
+                  <li>
+                    <a href="apex.html">Apex</a>
+                  </li>
+                  <li>
+                    <a href="morris.html">Morris</a>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <a href="maps.html">
+                  <i class="bi bi-globe2"></i>
+                  <span class="menu-text">Maps</span>
+                </a>
+              </li>
+              <li>
+                <a href="tabs.html">
+                  <i class="bi bi-slash-square"></i>
+                  <span class="menu-text">Tabs</span>
+                </a>
+              </li>
+              <li>
+                <a href="modals.html">
+                  <i class="bi bi-terminal"></i>
+                  <span class="menu-text">Modals</span>
+                </a>
+              </li>
+              <li>
+                <a href="icons.html">
+                  <i class="bi bi-textarea"></i>
+                  <span class="menu-text">Icons</span>
+                </a>
+              </li>
+              <li>
+                <a href="typography.html">
+                  <i class="bi bi-explicit"></i>
+                  <span class="menu-text">Typography</span>
+                </a>
+              </li>
+              <li class="treeview">
+                <a href="#!">
+                  <i class="bi bi-upc-scan"></i>
+                  <span class="menu-text">Login/Signup</span>
+                </a>
+                <ul class="treeview-menu">
+                  <li>
+                    <a href="login.html">Login</a>
+                  </li>
+                  <li>
+                    <a href="signup.html">Signup</a>
+                  </li>
+                  <li>
+                    <a href="forgot-password.html">Forgot Password</a>
+                  </li>
+                  <li>
+                    <a href="reset-password.html">Reset Password</a>
+                  </li>
+                  <li>
+                    <a href="lock-screen.html">Lock Screen</a>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <a href="page-not-found.html">
+                  <i class="bi bi-exclamation-diamond"></i>
+                  <span class="menu-text">Page Not Found</span>
+                </a>
+              </li>
+              <li>
+                <a href="maintenance.html">
+                  <i class="bi bi-exclamation-octagon"></i>
+                  <span class="menu-text">Maintenance</span>
+                </a>
+              </li>
+              <li class="treeview">
+                <a href="#!">
+                  <i class="bi bi-code-square"></i>
+                  <span class="menu-text">Nested Menu</span>
+                </a>
+                <ul class="treeview-menu">
+                  <li>
+                    <a href="#!">Nested 1</a>
+                  </li>
+                  <li>
+                    <a href="#!">
+                      Nested 2
+                      <i class="bi bi-caret-right-fill"></i>
+                    </a>
+                    <ul class="treeview-menu">
+                      <li>
+                        <a href="#!">Nested 2.1</a>
+                      </li>
+                      <li>
+                        <a href="#!">Nested 2.2
+                          <i class="bi bi-caret-right-fill"></i>
+                        </a>
+                        <ul class="treeview-menu">
+                          <li>
+                            <a href="#!">Nested 2.2.1</a>
+                          </li>
+                          <li>
+                            <a href="#!">Nested 2.2.2</a>
+                          </li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+          <!-- Sidebar menu ends -->
+
+        </nav>
+        <!-- Sidebar wrapper end -->
+
+        <!-- App container starts -->
+        <div class="app-container">
+
+          <!-- App hero header starts -->
+          <div class="app-hero-header d-flex align-items-center">
+
+            <!-- Breadcrumb start -->
+            <ol class="breadcrumb d-none d-lg-flex">
+              <li class="breadcrumb-item">
+                <a href="index.html" class="text-decoration-none">Home</a>
+              </li>
+              <li class="breadcrumb-item" aria-current="page">Contacts</li>
+            </ol>
+            <!-- Breadcrumb end -->
+
+            <!-- Filter start -->
+            <div class="ms-auto d-flex flex-row gap-1 day-filters">
+              <button type="button" class="btn btn-sm">Today</button>
+              <button type="button" class="btn btn-sm">7D</button>
+              <button type="button" class="btn btn-sm">2W</button>
+              <button type="button" class="btn btn-sm">1M</button>
+              <button type="button" class="btn btn-sm">3M</button>
+              <button type="button" class="btn btn-sm">6M</button>
+              <button type="button" class="btn btn-sm btn-info">1Y</button>
+            </div>
+            <!-- Filter end -->
+
+          </div>
+          <!-- App Hero header ends -->
+
+          <!-- App body starts -->
+          <div class="app-body">
+
+            <!-- Row starts -->
+            <div class="row gx-3">
+              <div class="col-sm-12">
+                <div class="card mb-3">
+                  <div class="card-body">
+
+                    <!-- Search starts -->
+                    <div class="row gx-3 justify-content-end">
+                      <div class="col-sm-4">
+                        <div class="d-flex gap-2">
+                          <div class="input-group">
+                            <input type="text" class="form-control" id="searchContact" placeholder="Search Contact">
+                            <button class="btn btn-secondary" type="button">Search</button>
+                          </div>
+                          <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                            data-bs-target="#createNewContact">Create</button>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- Search ends -->
+
+                    <!-- Create new contact modal -->
+                    <div class="modal fade" id="createNewContact" tabindex="-1" aria-labelledby="createNewContactLabel"
+                      aria-hidden="true">
+                      <div class="modal-dialog">
+                        <div class="modal-content">
+                          <div class="modal-header flex-column">
+                            <div class="text-center">
+                              <h4 class="text-primary">Create New Contact</h4>
+                              <p class="m-0">
+                                Enter the contact's name and an email or phone number. To pick the account where you
+                                want to save the contact.
+                              </p>
+                            </div>
+                          </div>
+                          <div class="modal-body">
+
+                            <!-- Row starts -->
+                            <div class="row gx-3">
+                              <div class="col-sm-12">
+                                <div class="mb-3">
+                                  <label for="fullName" class="form-label">Full Name<span
+                                      class="text-danger fs-5">*</span></label>
+                                  <input type="text" class="form-control" id="fullName"
+                                    placeholder="Enter your full name">
+                                </div>
+                              </div>
+                              <div class="col-sm-12">
+                                <div class="mb-3">
+                                  <label for="yourEmail" class="form-label">Email <span
+                                      class="text-danger fs-5">*</span></label>
+                                  <input type="email" class="form-control" id="yourEmail"
+                                    placeholder="Enter your email">
+                                </div>
+                              </div>
+                              <div class="col-sm-12">
+                                <div class="mb-3">
+                                  <label for="yourPhone" class="form-label">Phone</label>
+                                  <input type="text" class="form-control" id="yourPhone"
+                                    placeholder="Enter your phone number">
+                                </div>
+                              </div>
+                              <div class="col-sm-12">
+                                <div class="mb-3">
+                                  <label for="yourDesignation" class="form-label">Designation</label>
+                                  <input type="text" class="form-control" id="yourDesignation"
+                                    placeholder="Enter your designation">
+                                </div>
+                              </div>
+                            </div>
+                            <!-- Row ends -->
+
+                          </div>
+                          <div class="modal-footer">
+                            <button type="button" class="btn btn-light" data-bs-dismiss="modal">
+                              Close
+                            </button>
+                            <button type="button" class="btn btn-primary">
+                              Create
+                            </button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- Create new contact modal ends -->
+
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Row ends -->
+
+            <!-- Row starts -->
+            <div class="row gx-3">
+              <div class="col-xxl-3 col-lg-6 col-12">
+                <div class="card mb-3">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center flex-row">
+                      <img src="assets/images/user2.png" alt="Bootstrap Themes" class="rounded-circle img-3xx">
+                      <div class="ms-3">
+                        <h6 class="mb-1">Myrtle Grant</h6>
+                        <p class="mb-1">info@testing.com</p>
+                        <p class="m-0 small">Web Developer</p>
+                      </div>
+                      <div class="ms-auto">
+                        <a href="#" class="me-1 icon-box sm bg-light bg-opacity-10 rounded-circle bookmark-contact"><i
+                            class="bi bi-heart-fill lh-1 text-danger"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xxl-3 col-lg-6 col-12">
+                <div class="card mb-3">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center flex-row">
+                      <img src="assets/images/user3.png" alt="Bootstrap Themes" class="rounded-circle img-3xx">
+                      <div class="ms-3">
+                        <h6 class="mb-1">Thelma Lyons</h6>
+                        <p class="mb-1">info@testing.com</p>
+                        <p class="m-0 small">Admin Developer</p>
+                      </div>
+                      <div class="ms-auto">
+                        <a href="#" class="me-1 icon-box sm bg-light bg-opacity-10 rounded-circle bookmark-contact"><i
+                            class="bi bi-heart-fill lh-1 text-light"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xxl-3 col-lg-6 col-12">
+                <div class="card mb-3">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center flex-row">
+                      <img src="assets/images/user4.png" alt="Bootstrap Themes" class="rounded-circle img-3xx">
+                      <div class="ms-3">
+                        <h6 class="mb-1">Pete Cuevas</h6>
+                        <p class="mb-1">info@testing.com</p>
+                        <p class="m-0 small">Freelance Developer</p>
+                      </div>
+                      <div class="ms-auto">
+                        <a href="#" class="me-1 icon-box sm bg-light bg-opacity-10 rounded-circle bookmark-contact"><i
+                            class="bi bi-heart-fill lh-1 text-light"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xxl-3 col-lg-6 col-12">
+                <div class="card mb-3">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center flex-row">
+                      <img src="assets/images/user.png" alt="Bootstrap Themes" class="rounded-circle img-3xx">
+                      <div class="ms-3">
+                        <h6 class="mb-1">Christian Rosario</h6>
+                        <p class="mb-1">info@testing.com</p>
+                        <p class="m-0 small">Web Developer</p>
+                      </div>
+                      <div class="ms-auto">
+                        <a href="#" class="me-1 icon-box sm bg-light bg-opacity-10 rounded-circle bookmark-contact"><i
+                            class="bi bi-heart-fill lh-1 text-light"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xxl-3 col-lg-6 col-12">
+                <div class="card mb-3">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center flex-row">
+                      <img src="assets/images/user1.png" alt="Bootstrap Themes" class="rounded-circle img-3xx">
+                      <div class="ms-3">
+                        <h6 class="mb-1">Efren Rice</h6>
+                        <p class="mb-1">info@testing.com</p>
+                        <p class="m-0 small">HTML Developer</p>
+                      </div>
+                      <div class="ms-auto">
+                        <a href="#" class="me-1 icon-box sm bg-light bg-opacity-10 rounded-circle bookmark-contact"><i
+                            class="bi bi-heart-fill lh-1 text-danger"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xxl-3 col-lg-6 col-12">
+                <div class="card mb-3">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center flex-row">
+                      <img src="assets/images/user5.png" alt="Bootstrap Themes" class="rounded-circle img-3xx">
+                      <div class="ms-3">
+                        <h6 class="mb-1">Elaine Huynh</h6>
+                        <p class="mb-1">info@testing.com</p>
+                        <p class="m-0 small">UX Designer</p>
+                      </div>
+                      <div class="ms-auto">
+                        <a href="#" class="me-1 icon-box sm bg-light bg-opacity-10 rounded-circle bookmark-contact"><i
+                            class="bi bi-heart-fill lh-1 text-danger"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xxl-3 col-lg-6 col-12">
+                <div class="card mb-3">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center flex-row">
+                      <img src="assets/images/user4.png" alt="Bootstrap Themes" class="rounded-circle img-3xx">
+                      <div class="ms-3">
+                        <h6 class="mb-1">Maura Woods</h6>
+                        <p class="mb-1">info@testing.com</p>
+                        <p class="m-0 small">Freelance Developer</p>
+                      </div>
+                      <div class="ms-auto">
+                        <a href="#" class="me-1 icon-box sm bg-light bg-opacity-10 rounded-circle bookmark-contact"><i
+                            class="bi bi-heart-fill lh-1 text-light"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xxl-3 col-lg-6 col-12">
+                <div class="card mb-3">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center flex-row">
+                      <img src="assets/images/user.png" alt="Bootstrap Themes" class="rounded-circle img-3xx">
+                      <div class="ms-3">
+                        <h6 class="mb-1">Stacey Ross</h6>
+                        <p class="mb-1">info@testing.com</p>
+                        <p class="m-0 small">Web Developer</p>
+                      </div>
+                      <div class="ms-auto">
+                        <a href="#" class="me-1 icon-box sm bg-light bg-opacity-10 rounded-circle bookmark-contact"><i
+                            class="bi bi-heart-fill lh-1 text-light"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xxl-3 col-lg-6 col-12">
+                <div class="card mb-3">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center flex-row">
+                      <img src="assets/images/user1.png" alt="Bootstrap Themes" class="rounded-circle img-3xx">
+                      <div class="ms-3">
+                        <h6 class="mb-1">Dale Osborn</h6>
+                        <p class="mb-1">info@testing.com</p>
+                        <p class="m-0 small">HTML Developer</p>
+                      </div>
+                      <div class="ms-auto">
+                        <a href="#" class="me-1 icon-box sm bg-light bg-opacity-10 rounded-circle bookmark-contact"><i
+                            class="bi bi-heart-fill lh-1 text-light"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xxl-3 col-lg-6 col-12">
+                <div class="card mb-3">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center flex-row">
+                      <img src="assets/images/user.png" alt="Bootstrap Themes" class="rounded-circle img-3xx">
+                      <div class="ms-3">
+                        <h6 class="mb-1">Tonya Keller</h6>
+                        <p class="mb-1">info@testing.com</p>
+                        <p class="m-0 small">Web Developer</p>
+                      </div>
+                      <div class="ms-auto">
+                        <a href="#" class="me-1 icon-box sm bg-light bg-opacity-10 rounded-circle bookmark-contact"><i
+                            class="bi bi-heart-fill lh-1 text-light"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xxl-3 col-lg-6 col-12">
+                <div class="card mb-3">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center flex-row">
+                      <img src="assets/images/user.png" alt="Bootstrap Themes" class="rounded-circle img-3xx">
+                      <div class="ms-3">
+                        <h6 class="mb-1">Christian Rosario</h6>
+                        <p class="mb-1">info@testing.com</p>
+                        <p class="m-0 small">Web Developer</p>
+                      </div>
+                      <div class="ms-auto">
+                        <a href="#" class="me-1 icon-box sm bg-light bg-opacity-10 rounded-circle bookmark-contact"><i
+                            class="bi bi-heart-fill lh-1 text-light"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xxl-3 col-lg-6 col-12">
+                <div class="card mb-3">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center flex-row">
+                      <img src="assets/images/user1.png" alt="Bootstrap Themes" class="rounded-circle img-3xx">
+                      <div class="ms-3">
+                        <h6 class="mb-1">Efren Rice</h6>
+                        <p class="mb-1">info@testing.com</p>
+                        <p class="m-0 small">HTML Developer</p>
+                      </div>
+                      <div class="ms-auto">
+                        <a href="#" class="me-1 icon-box sm bg-light bg-opacity-10 rounded-circle bookmark-contact"><i
+                            class="bi bi-heart-fill lh-1 text-danger"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xxl-3 col-lg-6 col-12">
+                <div class="card mb-3">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center flex-row">
+                      <img src="assets/images/user1.png" alt="Bootstrap Themes" class="rounded-circle img-3xx">
+                      <div class="ms-3">
+                        <h6 class="mb-1">Lina Snow</h6>
+                        <p class="mb-1">info@testing.com</p>
+                        <p class="m-0 small">HTML Developer</p>
+                      </div>
+                      <div class="ms-auto">
+                        <a href="#" class="me-1 icon-box sm bg-light bg-opacity-10 rounded-circle bookmark-contact"><i
+                            class="bi bi-heart-fill lh-1 text-danger"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xxl-3 col-lg-6 col-12">
+                <div class="card mb-3">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center flex-row">
+                      <img src="assets/images/user2.png" alt="Bootstrap Themes" class="rounded-circle img-3xx">
+                      <div class="ms-3">
+                        <h6 class="mb-1">Yolanda Arnold</h6>
+                        <p class="mb-1">info@testing.com</p>
+                        <p class="m-0 small">Web Developer</p>
+                      </div>
+                      <div class="ms-auto">
+                        <a href="#" class="me-1 icon-box sm bg-light bg-opacity-10 rounded-circle bookmark-contact"><i
+                            class="bi bi-heart-fill lh-1 text-danger"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xxl-3 col-lg-6 col-12">
+                <div class="card mb-3">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center flex-row">
+                      <img src="assets/images/user3.png" alt="Bootstrap Themes" class="rounded-circle img-3xx">
+                      <div class="ms-3">
+                        <h6 class="mb-1">Silas Patel</h6>
+                        <p class="mb-1">info@testing.com</p>
+                        <p class="m-0 small">Admin Developer</p>
+                      </div>
+                      <div class="ms-auto">
+                        <a href="#" class="me-1 icon-box sm bg-light bg-opacity-10 rounded-circle bookmark-contact"><i
+                            class="bi bi-heart-fill lh-1 text-danger"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xxl-3 col-lg-6 col-12">
+                <div class="card mb-3">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center flex-row">
+                      <img src="assets/images/user5.png" alt="Bootstrap Themes" class="rounded-circle img-3xx">
+                      <div class="ms-3">
+                        <h6 class="mb-1">Noemi Silva</h6>
+                        <p class="mb-1">info@testing.com</p>
+                        <p class="m-0 small">UX Designer</p>
+                      </div>
+                      <div class="ms-auto">
+                        <a href="#" class="me-1 icon-box sm bg-light bg-opacity-10 rounded-circle bookmark-contact"><i
+                            class="bi bi-heart-fill lh-1 text-light"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xxl-3 col-lg-6 col-12">
+                <div class="card mb-3">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center flex-row">
+                      <img src="assets/images/user2.png" alt="Bootstrap Themes" class="rounded-circle img-3xx">
+                      <div class="ms-3">
+                        <h6 class="mb-1">Ruth Thornton</h6>
+                        <p class="mb-1">info@testing.com</p>
+                        <p class="m-0 small">Web Developer</p>
+                      </div>
+                      <div class="ms-auto">
+                        <a href="#" class="me-1 icon-box sm bg-light bg-opacity-10 rounded-circle bookmark-contact"><i
+                            class="bi bi-heart-fill lh-1 text-danger"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xxl-3 col-lg-6 col-12">
+                <div class="card mb-3">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center flex-row">
+                      <img src="assets/images/user3.png" alt="Bootstrap Themes" class="rounded-circle img-3xx">
+                      <div class="ms-3">
+                        <h6 class="mb-1">Kevin Spacey</h6>
+                        <p class="mb-1">info@testing.com</p>
+                        <p class="m-0 small">Admin Developer</p>
+                      </div>
+                      <div class="ms-auto">
+                        <a href="#" class="me-1 icon-box sm bg-light bg-opacity-10 rounded-circle bookmark-contact"><i
+                            class="bi bi-heart-fill lh-1 text-light"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xxl-3 col-lg-6 col-12">
+                <div class="card mb-3">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center flex-row">
+                      <img src="assets/images/user4.png" alt="Bootstrap Themes" class="rounded-circle img-3xx">
+                      <div class="ms-3">
+                        <h6 class="mb-1">Ralph Waters</h6>
+                        <p class="mb-1">info@testing.com</p>
+                        <p class="m-0 small">Freelance Developer</p>
+                      </div>
+                      <div class="ms-auto">
+                        <a href="#" class="me-1 icon-box sm bg-light bg-opacity-10 rounded-circle bookmark-contact"><i
+                            class="bi bi-heart-fill lh-1 text-light"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xxl-3 col-lg-6 col-12">
+                <div class="card mb-3">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center flex-row">
+                      <img src="assets/images/user5.png" alt="Bootstrap Themes" class="rounded-circle img-3xx">
+                      <div class="ms-3">
+                        <h6 class="mb-1">Elliott Hermans</h6>
+                        <p class="mb-1">info@testing.com</p>
+                        <p class="m-0 small">UX Designer</p>
+                      </div>
+                      <div class="ms-auto">
+                        <a href="#" class="me-1 icon-box sm bg-light bg-opacity-10 rounded-circle bookmark-contact"><i
+                            class="bi bi-heart-fill lh-1 text-light"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Row ends -->
+
+          </div>
+          <!-- App body ends -->
+
+          <!-- App footer start -->
+          <div class="app-footer">
+            <span>© Bootstrap Gallery 2025</span>
+          </div>
+          <!-- App footer end -->
+
+        </div>
+        <!-- App container ends -->
+
+      </div>
+      <!-- Main container end -->
+
+    </div>
+    <!-- Page wrapper end -->
+
+    <!-- *************
+			************ JavaScript Files *************
+		************* -->
+    <!-- Required jQuery first, then Bootstrap Bundle JS -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+
+    <!-- *************
+			************ Vendor Js Files *************
+		************* -->
+
+    <!-- Overlay Scroll JS -->
+    <script src="assets/vendor/overlay-scroll/jquery.overlayScrollbars.min.js"></script>
+    <script src="assets/vendor/overlay-scroll/custom-scrollbar.js"></script>
+
+    <!-- Apex Charts -->
+    <script src="assets/vendor/apex/apexcharts.min.js"></script>
+    <script src="assets/vendor/apex/custom/common/credits.js"></script>
+
+    <!-- Custom JS files -->
+    <script src="assets/js/custom.js"></script>
+  </body>
+
+</html>
